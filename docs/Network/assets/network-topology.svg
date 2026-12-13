@@ -1,0 +1,300 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 800" width="1360" height="800" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Geist', sans-serif">
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#374151"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1d5fbf"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+
+  <style>
+    .bg { fill: #ffffff; }
+    .title { font-size: 19px; font-weight: 700; fill: #0a0a0a; }
+    .subtitle { font-size: 12px; fill: #64748b; }
+    .cluster-box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.4; rx: 10; }
+    .cluster-sub { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.2; stroke-dasharray: 4 3; rx: 8; }
+    .cluster-cloud { fill: #f4f7fc; stroke: #93b4e5; stroke-width: 1.4; rx: 10; }
+    .cluster-title { font-size: 14px; font-weight: 700; fill: #111827; }
+    .cluster-sub-title { font-size: 12px; font-weight: 600; fill: #334155; }
+    .node { fill: #ffffff; stroke: #94a3b8; stroke-width: 1.2; rx: 6; }
+    .node-primary { fill: #ffffff; stroke: #1d5fbf; stroke-width: 1.6; rx: 6; }
+    .node-fixed { fill: #f0fdf4; stroke: #16a34a; stroke-width: 1.4; rx: 6; }
+    .node-muted { fill: #f9fafb; stroke: #cbd5e1; stroke-width: 1.1; stroke-dasharray: 4 3; rx: 6; }
+    .node-backup { fill: #fffbeb; stroke: #d97706; stroke-width: 1.3; stroke-dasharray: 4 3; rx: 6; }
+    .n-title { font-size: 12.5px; font-weight: 600; fill: #0f172a; }
+    .n-sub { font-size: 10.8px; fill: #475569; }
+    .n-mono { font-size: 10.4px; fill: #1e293b; font-family: 'Geist Mono', 'SF Mono', Menlo, Consolas, monospace; }
+    .n-muted { font-size: 10.5px; fill: #64748b; }
+    .edge-solid { fill: none; stroke: #374151; stroke-width: 1.5; }
+    .edge-blue { fill: none; stroke: #1d5fbf; stroke-width: 1.6; stroke-dasharray: 6 3; }
+    .edge-green { fill: none; stroke: #15803d; stroke-width: 1.5; stroke-dasharray: 5 3; }
+    .edge-amber { fill: none; stroke: #b45309; stroke-width: 1.5; stroke-dasharray: 4 3; }
+    .edge-muted { fill: none; stroke: #9ca3af; stroke-width: 1.2; stroke-dasharray: 3 3; }
+    .edge-label-bg { fill: #ffffff; opacity: 0.94; }
+    .edge-label { font-size: 10.5px; fill: #334155; }
+    .edge-label-blue { font-size: 10.5px; font-weight: 600; fill: #1d5fbf; }
+    .edge-label-green { font-size: 10.5px; font-weight: 600; fill: #15803d; }
+    .edge-label-amber { font-size: 10.5px; font-weight: 600; fill: #b45309; }
+  </style>
+
+  <!-- Canvas -->
+  <rect class="bg" x="0" y="0" width="1360" height="800"/>
+
+  <!-- Header -->
+  <text class="title" x="24" y="34">跨地域设备与网络拓扑汇总（按物理位置聚类）</text>
+  <text class="subtitle" x="24" y="54">左侧为家庭合租双层 NAT 与双网卡应急链路，中间为国内自建 Tailnet 与海外代理节点，右侧为公司双线办公网与机房网段</text>
+
+  <!-- ===================================================================== -->
+  <!-- CLUSTER 1: HOME (LEFT COLUMN: x=24..500, w=476)                       -->
+  <!-- ===================================================================== -->
+  <rect class="cluster-box" x="24" y="74" width="476" height="660"/>
+  <text class="cluster-title" x="40" y="99">家里（上下两层合租 · 电信宽带 PPPoE / MTU 1492）</text>
+
+  <!-- Sub-cluster 1A: Upstairs Weak-Current Box & Neighbor -->
+  <rect class="cluster-sub" x="38" y="114" width="448" height="244"/>
+  <text class="cluster-sub-title" x="52" y="135">楼上 · 门外公用弱电箱 &amp; 楼上租客</text>
+
+  <!-- Modem -->
+  <rect class="node-fixed" x="50" y="148" width="224" height="78"/>
+  <text class="n-title" x="62" y="169">电信光猫（已更换新光猫）</text>
+  <text class="n-mono" x="62" y="186">LAN 192.168.1.1/24 (路由+DHCP)</text>
+  <text class="n-sub" x="62" y="203">网口1: 上网口（原2010旧猫故障口）</text>
+  <text class="n-muted" x="62" y="218">网口2: iTV 电视 VLAN（未接）</text>
+
+  <!-- Switch SG105C -->
+  <rect class="node-fixed" x="50" y="256" width="224" height="88"/>
+  <text class="n-title" x="62" y="277">水星 SG105C（5口千兆交换机）</text>
+  <text class="n-sub" x="62" y="294">替代已淘汰的老旧百兆模块 A</text>
+  <text class="n-sub" x="62" y="311">•「卧室2」暗线 → 楼上租客</text>
+  <text class="n-sub" x="62" y="328">•「客厅」8芯千兆暗线 → 楼下</text>
+
+  <!-- Upstairs Neighbor -->
+  <rect class="node" x="312" y="148" width="162" height="78"/>
+  <text class="n-title" x="324" y="170">楼上租客路由器</text>
+  <text class="n-mono" x="324" y="188">WAN 192.168.1.x</text>
+  <text class="n-sub" x="324" y="205">独立第二层 NAT</text>
+  <text class="n-muted" x="324" y="219">（光猫须保持路由模式）</text>
+
+  <!-- Module B (Unused phone splitter) -->
+  <rect class="node-muted" x="312" y="256" width="162" height="88"/>
+  <text class="n-title" x="324" y="277">旧模块 B（无源电话板）</text>
+  <text class="n-muted" x="324" y="295">无电源 / 铜箔并联 / IN 空</text>
+  <text class="n-muted" x="324" y="312">2/3/4 口压着床边等暗线</text>
+  <text class="n-muted" x="324" y="328">（当前不通外网）</text>
+
+  <!-- Internal edges inside 1A -->
+  <line class="edge-solid" x1="162" y1="226" x2="162" y2="254" marker-end="url(#arrow-solid)"/>
+  <text class="edge-label" x="171" y="244">网口1短线</text>
+
+  <path class="edge-solid" d="M 274 288 L 293 288 L 293 187 L 310 187" marker-end="url(#arrow-solid)"/>
+  <rect class="edge-label-bg" x="276" y="226" width="34" height="14"/>
+  <text class="edge-label" x="277" y="237">卧室2</text>
+
+  <!-- Sub-cluster 1B: Downstairs Room -->
+  <rect class="cluster-sub" x="38" y="378" width="448" height="342"/>
+  <text class="cluster-sub-title" x="102" y="399">楼下 · 个人房间（第二层 NAT · LAN 192.168.0.0/24）</text>
+
+  <!-- Router N60 Pro -->
+  <rect class="node-primary" x="50" y="414" width="254" height="72"/>
+  <text class="n-title" x="62" y="435">路由器 N60 Pro（电视柜下唯一网口）</text>
+  <text class="n-mono" x="62" y="453">LAN 192.168.0.1/24 | WAN 192.168.1.x</text>
+  <text class="n-sub" x="62" y="471">开启 UPnP · WPA2/WPA3-PSK · Wi-Fi 6</text>
+
+  <!-- Unused bedside wall ports -->
+  <rect class="node-muted" x="320" y="414" width="154" height="72"/>
+  <text class="n-title" x="332" y="436">床边墙面 2×RJ45</text>
+  <text class="n-muted" x="332" y="454">另一端接在模块 B</text>
+  <text class="n-muted" x="332" y="471">暂未接入交换机</text>
+
+  <!-- MacBook Pro (pro) -->
+  <rect class="node-primary" x="50" y="518" width="206" height="86"/>
+  <text class="n-title" x="62" y="539">主力 MacBook（pro）</text>
+  <text class="n-mono" x="62" y="556">TS 100.64.0.36 | 192.168.0.x</text>
+  <text class="n-sub" x="62" y="573">Wi-Fi 连 N60 Pro（0% 丢包）</text>
+  <text class="n-sub" x="62" y="590">v2rayN :10808 + Tailscale</text>
+
+  <!-- Windows Desktop -->
+  <rect class="node" x="270" y="518" width="204" height="86"/>
+  <text class="n-title" x="282" y="539">Windows 台式机（desktop）</text>
+  <text class="n-mono" x="282" y="556">TS 100.64.0.42 | 192.168.0.48</text>
+  <text class="n-sub" x="282" y="573">网线有线直连 N60 Pro</text>
+  <text class="n-sub" x="282" y="590">应急时无线网卡连手机热点</text>
+
+  <!-- Mobile Hotspot (Dual-NIC backup) -->
+  <rect class="node-backup" x="50" y="636" width="424" height="68"/>
+  <text class="n-title" x="62" y="657">手机蜂窝热点（双网卡排障 / 断网应急出口）</text>
+  <text class="n-sub" x="62" y="675">• Mac（pro）：保留 Wi-Fi 访问内网，USB 有线连 iPhone 走默认路由</text>
+  <text class="n-sub" x="62" y="692">• Windows 台式机：保留网线访问内网，无线网卡连手机热点走默认路由</text>
+
+  <!-- Edges between 1A and 1B & inside 1B -->
+  <path class="edge-solid" d="M 80 344 L 80 412" marker-end="url(#arrow-solid)"/>
+  <rect class="edge-label-bg" x="86" y="357" width="96" height="15"/>
+  <text class="edge-label" x="88" y="368">客厅暗线 (千兆)</text>
+
+  <path class="edge-muted" d="M 397 344 L 397 412" marker-end="url(#arrow-muted)"/>
+
+  <path class="edge-solid" d="M 153 486 L 153 516" marker-end="url(#arrow-solid)"/>
+  <text class="edge-label" x="112" y="505">Wi-Fi</text>
+
+  <path class="edge-solid" d="M 244 486 L 244 501 L 372 501 L 372 516" marker-end="url(#arrow-solid)"/>
+  <text class="edge-label" x="308" y="497">有线</text>
+
+  <path class="edge-amber" d="M 153 604 L 153 634" marker-start="url(#arrow-amber)" marker-end="url(#arrow-amber)"/>
+  <text class="edge-label-amber" x="161" y="623">USB 热点</text>
+
+  <path class="edge-amber" d="M 372 604 L 372 634" marker-start="url(#arrow-amber)" marker-end="url(#arrow-amber)"/>
+  <text class="edge-label-amber" x="380" y="623">Wi-Fi 热点</text>
+
+  <!-- ===================================================================== -->
+  <!-- CLUSTER 2: CLOUD / PUBLIC INFRA (MIDDLE COLUMN: x=570..922, w=352)    -->
+  <!-- ===================================================================== -->
+  <rect class="cluster-cloud" x="570" y="74" width="352" height="414"/>
+  <text class="cluster-title" x="586" y="99">国内云服务器 · 自建 Tailnet 基础设施</text>
+
+  <!-- Shanghai 4-in-1 -->
+  <rect class="node-primary" x="586" y="116" width="320" height="142"/>
+  <text class="n-title" x="598" y="137">阿里云上海节点（aliyun-sh · 主控与主中继）</text>
+  <text class="n-mono" x="598" y="155">TS 100.64.0.6 | DERP 194 (cnsh, ~11ms)</text>
+  <text class="n-sub" x="598" y="174">• Headscale 控制面 + Headplane 管理面板</text>
+  <text class="n-sub" x="598" y="191">• headscale-derp（443 TCP + 3478 UDP）</text>
+  <text class="n-sub" x="598" y="208">• Nginx Proxy Manager（已关缓冲与 6h 定时重载）</text>
+  <text class="n-sub" x="598" y="225">• DERPMap 已配置静态 IPv4（避免 DNS 负缓存）</text>
+  <text class="n-muted" x="598" y="244">两端到上海均直连，家 ↔ 公司跨网走此中继</text>
+
+  <!-- Beijing Backup DERP -->
+  <rect class="node" x="586" y="276" width="320" height="90"/>
+  <text class="n-title" x="598" y="297">阿里云北京节点（aliyun-bj · 热备 DERP）</text>
+  <text class="n-mono" x="598" y="315">TS 100.64.0.39 | DERP 193 (cnbj, ~30ms)</text>
+  <text class="n-sub" x="598" y="333">• 独立 DERP + 第二台 STUN（已配置静态 IPv4）</text>
+  <text class="n-sub" x="598" y="350">• EC-256 完整证书链 + acme.sh 自动续签</text>
+
+  <!-- Other Tailnet Internal Nodes -->
+  <rect class="node-muted" x="586" y="384" width="320" height="86"/>
+  <text class="n-title" x="598" y="405">其他 Tailnet 内部服务节点</text>
+  <text class="n-mono" x="598" y="423">100.64.0.22 / 100.64.0.44（内部服务与推理）</text>
+  <text class="n-sub" x="598" y="441">代理路由须配置 100.64.0.0/10 → DIRECT</text>
+  <text class="n-muted" x="598" y="458">否则 HTTP 客户端经代理转发至海外节点报 502</text>
+
+  <!-- Cluster 2B: Overseas Proxy -->
+  <rect class="cluster-cloud" x="570" y="508" width="352" height="226"/>
+  <text class="cluster-title" x="586" y="533">海外云服务器 · 代理出口</text>
+
+  <rect class="node-fixed" x="586" y="550" width="320" height="90"/>
+  <text class="n-title" x="598" y="571">主力洛杉矶 VPS（三网回程 CN2 GIA）</text>
+  <text class="n-mono" x="598" y="589">VLESS + REALITY + Vision (443/TCP)</text>
+  <text class="n-sub" x="598" y="607">• 电信往返 CN2（59.43.*），RTT ~135ms</text>
+  <text class="n-sub" x="598" y="624">• Xray 26.9.8+ 要求客户端支持后量子握手</text>
+
+  <rect class="node-muted" x="586" y="656" width="320" height="62"/>
+  <text class="n-title" x="598" y="676">备用 / 历史海外 VPS（普通 163 骨干网）</text>
+  <text class="n-muted" x="598" y="693">西雅图备用机；早期老节点曾短试 Hysteria2</text>
+  <text class="n-muted" x="598" y="708">两周后回程 UDP 全端口阻断，此后停用 UDP</text>
+
+  <!-- ===================================================================== -->
+  <!-- CLUSTER 3: COMPANY (RIGHT COLUMN: x=992..1336, w=344)                 -->
+  <!-- ===================================================================== -->
+  <rect class="cluster-box" x="992" y="74" width="344" height="660"/>
+  <text class="cluster-title" x="1008" y="99">公司（双线办公网 + 机房网段）</text>
+
+  <!-- Dual-WAN Gateway -->
+  <rect class="node-primary" x="1014" y="116" width="306" height="100"/>
+  <text class="n-title" x="1026" y="137">办公网出口网关（对称型 NAT）</text>
+  <text class="n-mono" x="1026" y="155">网关 192.168.10.254 | 内网 DNS .10.200</text>
+  <text class="n-sub" x="1026" y="173">• 电信 + 移动双运营商出海出口</text>
+  <text class="n-sub" x="1026" y="190">• 按 (源 IP, 目的 IP) L3 哈希选路</text>
+  <text class="n-muted" x="1026" y="206">同子网机器连同一海外节点可落到不同运营商</text>
+
+  <!-- Office LAN Sub-cluster -->
+  <rect class="cluster-sub" x="1014" y="236" width="306" height="292"/>
+  <text class="cluster-sub-title" x="1026" y="257">办公网子网（192.168.10.0/23）</text>
+
+  <!-- Work Linux -->
+  <rect class="node-primary" x="1028" y="272" width="278" height="98"/>
+  <text class="n-title" x="1040" y="293">公司 Linux 工作机（work）</text>
+  <text class="n-mono" x="1040" y="311">TS 100.64.0.40 | 192.168.10.229</text>
+  <text class="n-sub" x="1040" y="328">有线接入 · v2rayN :10808 + Tailscale</text>
+  <text class="n-sub" x="1040" y="345">访问主力海外 VPS 哈希至电信出口</text>
+  <text class="n-muted" x="1040" y="361">连家里 pro 经上海 DERP + ssh -C 压缩</text>
+
+  <!-- Work Air -->
+  <rect class="node" x="1028" y="410" width="278" height="98"/>
+  <text class="n-title" x="1040" y="431">随身 MacBook Air（air）</text>
+  <text class="n-mono" x="1040" y="449">TS 100.64.0.38 | 192.168.11.x</text>
+  <text class="n-sub" x="1040" y="466">公司 Wi-Fi（与有线同二层广播域）</text>
+  <text class="n-sub" x="1040" y="483">访问主力海外 VPS 哈希至移动出口</text>
+  <text class="n-muted" x="1040" y="499">在公司内与 work 走局域网 UDP 直连</text>
+
+  <!-- LAN Direct edge between work and air -->
+  <line class="edge-green" x1="1167" y1="370" x2="1167" y2="408" marker-start="url(#arrow-green)" marker-end="url(#arrow-green)"/>
+  <rect class="edge-label-bg" x="1175" y="381" width="114" height="16"/>
+  <text class="edge-label-green" x="1178" y="393">同网段 UDP 直连</text>
+
+  <!-- Server Room Sub-cluster -->
+  <rect class="cluster-sub" x="1014" y="548" width="306" height="172"/>
+  <text class="cluster-sub-title" x="1026" y="569">公司内网服务器 / 机房网段（三层路由可达）</text>
+
+  <rect class="node" x="1028" y="584" width="278" height="54"/>
+  <text class="n-title" x="1040" y="604">内部开发 / GPU 网段（192.168.3.0/24）</text>
+  <text class="n-sub" x="1040" y="623">固定单电信出口 · 内部域名 *.company.com</text>
+
+  <rect class="node" x="1028" y="650" width="278" height="54"/>
+  <text class="n-title" x="1040" y="670">仿真 / 测试机房网段（192.168.50.0/24）</text>
+  <text class="n-sub" x="1040" y="689">固定单移动出口 · 独立专线接入</text>
+
+  <!-- Internal edges in Company -->
+  <line class="edge-solid" x1="1167" y1="216" x2="1167" y2="236"/>
+  <path class="edge-solid" d="M 1014 634 L 1003 634 L 1003 166 L 1014 166"/>
+
+  <!-- ===================================================================== -->
+  <!-- CROSS-CLUSTER LOGICAL / WAN CONNECTIONS (70px wide gutters!)          -->
+  <!-- ===================================================================== -->
+
+  <!-- Home <-> Shanghai DERP -->
+  <path class="edge-blue" d="M 502 187 L 568 187" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+  <text class="edge-label-blue" x="535" y="177" text-anchor="middle">DERP TCP</text>
+
+  <!-- Company <-> Shanghai DERP -->
+  <path class="edge-blue" d="M 924 187 L 990 187" marker-start="url(#arrow-blue)" marker-end="url(#arrow-blue)"/>
+  <text class="edge-label-blue" x="957" y="177" text-anchor="middle">DERP TCP</text>
+
+  <!-- Home -> Overseas CN2 GIA Proxy -->
+  <path class="edge-green" d="M 502 595 L 568 595" marker-end="url(#arrow-green)"/>
+  <text class="edge-label-green" x="535" y="585" text-anchor="middle">CN2 代理</text>
+
+  <!-- Company -> Overseas CN2 GIA Proxy -->
+  <path class="edge-green" d="M 990 595 L 924 595" marker-end="url(#arrow-green)"/>
+  <text class="edge-label-green" x="957" y="585" text-anchor="middle">双线代理</text>
+
+  <!-- ===================================================================== -->
+  <!-- LEGEND BAR (BOTTOM)                                                   -->
+  <!-- ===================================================================== -->
+  <rect x="24" y="750" width="1312" height="36" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+
+  <line class="edge-solid" x1="44" y1="768" x2="76" y2="768" marker-end="url(#arrow-solid)"/>
+  <text class="edge-label" x="84" y="772">物理有线 / Wi-Fi 链路</text>
+
+  <line class="edge-blue" x1="238" y1="768" x2="270" y2="768" marker-end="url(#arrow-blue)"/>
+  <text class="edge-label" x="278" y="772">Tailscale 组网 / DERP 中继</text>
+
+  <line class="edge-green" x1="464" y1="768" x2="496" y2="768" marker-end="url(#arrow-green)"/>
+  <text class="edge-label" x="504" y="772">海外代理隧道 / 局域网直连</text>
+
+  <line class="edge-amber" x1="686" y1="768" x2="718" y2="768" marker-end="url(#arrow-amber)"/>
+  <text class="edge-label" x="726" y="772">双网卡应急热点链路</text>
+
+  <rect class="node-fixed" x="884" y="760" width="16" height="16"/>
+  <text class="edge-label" x="908" y="772">已换新 / 核心稳定节点</text>
+
+  <rect class="node-muted" x="1076" y="760" width="16" height="16"/>
+  <text class="edge-label" x="1100" y="772">闲置 / 备用 / 历史节点</text>
+</svg>
