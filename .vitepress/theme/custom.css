@@ -441,3 +441,38 @@
   color: var(--text) !important;
   font-weight: 500 !important;
 }
+
+/* Side-by-side image comparison tables written in plain Markdown */
+.vp-doc table:has(td > img) {
+  table-layout: fixed;
+}
+
+.vp-doc table:has(td > img) th,
+.vp-doc table:has(td > img) td {
+  padding-right: 16px;
+}
+
+.vp-doc table:has(td > img) th:last-child,
+.vp-doc table:has(td > img) td:last-child {
+  padding-right: 0;
+}
+
+.vp-doc table:has(td > img) td:has(> img) {
+  padding-top: 0.6rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 0 !important;
+  vertical-align: middle;
+}
+
+.vp-doc table:has(td > img) td > img {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .vp-doc table:has(td > img) th,
+  .vp-doc table:has(td > img) td {
+    padding-right: 10px;
+  }
+}

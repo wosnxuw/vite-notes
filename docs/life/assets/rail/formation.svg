@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 417" role="img" aria-labelledby="title desc">
+  <title id="title">CR400AF 系列的编组方式</title>
+  <desc id="desc">CR400AF 单组八辆。两组重联后共有十六辆，中间两个驾驶室隔断了通道。CR400AF-A 和 CR400AF-B 分别为完整的十六辆和十七辆长编组。</desc>
+  <style>
+    @media (max-width: 560px) {
+      text { font-size: 29px }
+      text[font-size="17"] { font-size: 24px }
+    }
+  </style>
+  <defs>
+    <g id="car">
+      <rect x="1" width="39" height="21" rx="3" fill="#fff" stroke="#778396"/>
+      <path d="M3 9H38" stroke="#6b7787" stroke-width="5" stroke-dasharray="5 1"/>
+      <path d="M3 16H38" stroke="#b8c2cf" stroke-width="2"/>
+      <path d="M5 22H12M29 22H36" stroke="#566272" stroke-width="3"/>
+    </g>
+    <g id="cab">
+      <path d="M1 17Q10 1 24 0H40V21H6Q0 21 1 17Z" fill="#e3eeff" stroke="#1d5fbf"/>
+      <path d="M9 11Q19 2 28 4L17 11Z" fill="#1d5fbf"/>
+      <path d="M10 16H39" stroke="#1d5fbf" stroke-width="2"/>
+      <path d="M6 22H13M29 22H36" stroke="#566272" stroke-width="3"/>
+    </g>
+    <g id="three"><use href="#car"/><use href="#car" x="41"/><use href="#car" x="82"/></g>
+    <g id="six"><use href="#three"/><use href="#three" x="123"/></g>
+    <g id="eight"><use href="#cab"/><use href="#six" x="41"/><use href="#cab" transform="translate(328) scale(-1 1)"/></g>
+  </defs>
+  <rect width="790" height="417" rx="6" fill="#f1f3f6"/>
+  <g transform="translate(40 0)" font-family="sans-serif" fill="#1b2736" font-size="20">
+    <text y="42" font-weight="600">CR400AF　8 辆</text>
+    <use href="#eight" y="60"/>
+    <text y="136" font-weight="600">两组 CR400AF 重联　8 + 8 辆</text>
+    <use href="#eight" y="154"/><use href="#eight" x="328" y="154"/>
+    <path d="M328 180V200H356" stroke="#1d5fbf" stroke-width="1.5" fill="none"/>
+    <text x="367" y="206" font-size="17" fill="#1d5fbf">8 号与 9 号车厢之间是两个车头</text>
+    <text y="254" font-weight="600">CR400AF-A　16 辆</text>
+    <g transform="translate(0 272)">
+      <use href="#cab"/><use href="#six" x="41"/><use href="#car" x="287"/><use href="#car" x="328"/>
+      <use href="#six" x="369"/><use href="#cab" transform="translate(656) scale(-1 1)"/>
+    </g>
+    <text y="352" font-weight="600">CR400AF-B　17 辆</text>
+    <g transform="translate(0 370)">
+      <use href="#cab"/><use href="#six" x="41"/><use href="#three" x="287"/>
+      <use href="#six" x="410"/><use href="#cab" transform="translate(697) scale(-1 1)"/>
+    </g>
+  </g>
+</svg>

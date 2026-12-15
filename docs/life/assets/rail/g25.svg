@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-labelledby="title desc">
+  <title id="title">2026 年 1 月 26 日前后，京沪高铁 G25 次的停站和全程历时</title>
+  <desc id="desc">从北京南到上海虹桥，调图前中途停五站，全程 294 分钟。调图后只停南京南，全程 258 分钟，相差 36 分钟。站点按顺序排列，横向位置不代表距离。</desc>
+  <style>
+    @media (max-width: 560px) {
+      text { font-size: 25px }
+      .ends text { font-size: 27px }
+      .duration text { font-size: 22px }
+    }
+  </style>
+  <defs>
+    <g id="end"><circle r="7" fill="currentColor"/><circle r="3" fill="#fff"/></g>
+    <circle id="stop" r="5.5" fill="white" stroke="currentColor" stroke-width="3"/>
+  </defs>
+  <rect width="760" height="320" rx="6" fill="#f1f3f6"/>
+  <g transform="translate(0 36)" font-family="sans-serif" text-anchor="middle" font-size="17" fill="#263444">
+    <g class="ends" font-weight="600" font-size="20">
+      <text x="65">北京南</text><text x="687">上海虹桥</text>
+    </g>
+    <g stroke="#c7cfd9" stroke-dasharray="4 5"><path d="M65 17V168M687 17V168"/></g>
+    <g color="#4e5969" transform="translate(0 79)">
+      <path d="M65 0H687" stroke="currentColor" stroke-width="4"/>
+      <use href="#end" x="65"/><use href="#stop" x="157"/><use href="#stop" x="247"/><use href="#stop" x="337"/>
+      <use href="#stop" x="525"/><use href="#stop" x="608"/><use href="#end" x="687"/>
+      <text x="157" y="-16">天津南</text><text x="247" y="-16">济南西</text><text x="337" y="-16">徐州东</text>
+      <text x="525" y="-16">常州北</text><text x="608" y="-16">苏州北</text>
+      <text x="65" y="33">调图前</text>
+    </g>
+    <g color="#1d5fbf" fill="#1d5fbf" transform="translate(0 158)">
+      <path d="M65 0H687" stroke="currentColor" stroke-width="4"/>
+      <use href="#end" x="65"/><use href="#stop" x="431"/><use href="#end" x="687"/>
+      <text x="431" y="-16">南京南</text><text x="65" y="33">调图后</text>
+    </g>
+    <g class="duration" text-anchor="start" font-size="18">
+      <text x="18" y="230">4小时54分</text><text x="18" y="263" fill="#1d5fbf">4小时18分</text>
+      <path d="M155 224H684.2" stroke="#677484" stroke-width="12"/>
+      <path d="M155 257H619.4" stroke="#1d5fbf" stroke-width="12"/>
+      <path d="M619.4 257H684.2" stroke="#b7cee9" stroke-width="12"/>
+      <text x="650" y="199" text-anchor="middle" font-size="18" fill="#1d5fbf">少 36 分钟</text>
+    </g>
+  </g>
+</svg>

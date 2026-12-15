@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" role="img" aria-labelledby="title desc">
+  <title id="title">一排动车组座位的字母排列</title>
+  <desc id="desc">二等座由 A B C 和 D F 组成，一等座由 A C 和 D F 组成。A、F 靠窗，C、D 靠过道。</desc>
+  <style>
+    @media (max-width: 560px) {
+      text { font-size: 28px }
+      text[font-size="16"] { font-size: 24px }
+    }
+  </style>
+  <defs>
+    <g id="seat" fill="currentColor">
+      <rect x="-32" y="-31" width="64" height="63" rx="11"/>
+      <path d="M-32-1V23Q-32 33-22 33H22Q32 33 32 23V-1" stroke="#667585" stroke-width="5" fill="none"/>
+    </g>
+    <g id="pair">
+      <use href="#seat" color="#dceaff"/><use href="#seat" x="84" color="#fff"/>
+    </g>
+  </defs>
+  <rect width="700" height="270" rx="6" fill="#f1f3f6"/>
+  <g font-family="sans-serif" text-anchor="middle" font-size="20" fill="#243143">
+    <g fill="#536174" font-size="17"><text x="181" y="33">车窗</text><text x="596" y="33">车窗</text></g>
+    <g stroke="#94b7e9" stroke-width="6" stroke-linecap="round"><path d="M127 56V117M127 174V235M651 56V117M651 174V235"/></g>
+    <g transform="translate(181 84)">
+      <text x="-120" y="7">二等座</text>
+      <use href="#pair"/><use href="#seat" x="168" color="#fff"/>
+      <use href="#pair" transform="translate(415) scale(-1 1)"/>
+      <text y="7" fill="#1d5fbf">A</text><text x="84" y="7">B</text><text x="168" y="7">C</text><text x="250" y="7" fill="#536174" font-size="16">过道</text>
+      <text x="331" y="7">D</text><text x="415" y="7" fill="#1d5fbf">F</text>
+    </g>
+    <g transform="translate(189 202)">
+      <text x="-128" y="7">一等座</text>
+      <use href="#pair" transform="scale(1.15 1)"/>
+      <use href="#pair" transform="translate(399) scale(-1.15 1)"/>
+      <text y="7" fill="#1d5fbf">A</text><text x="96.6" y="7">C</text><text x="200" y="7" fill="#536174" font-size="16">过道</text>
+      <text x="302.4" y="7">D</text><text x="399" y="7" fill="#1d5fbf">F</text>
+    </g>
+  </g>
+</svg>

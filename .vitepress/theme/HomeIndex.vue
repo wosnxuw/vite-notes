@@ -206,7 +206,8 @@ const catalog = [
       { title: 'macOS系统与开发环境', path: '/OS/macOS系统与开发环境', note: '键鼠映射 / Homebrew & Gatekeeper / fnm & uv & 本地 Docker 反思' },
       { title: 'Windows系统技巧与排障', path: '/OS/Windows系统技巧与排障', note: 'APIPA 双机直连 / 四级权限模型 / PowerShell / 睡眠自动唤醒排障' },
       { title: 'Web3', path: '/Web3/Web3', note: '共识机制 / 智能合约 / 钱包签名' },
-      { title: '火车飞机', path: '/life/火车飞机', note: '出行航司与车型备忘' },
+      { title: '民航客机识别', path: '/life/民航客机识别', note: '波音与空客 / 机型实拍对比' },
+      { title: '高速铁路与动车组', path: '/life/高速铁路与动车组', note: '车次与车型 / 编组 / 选座与充电' },
       { title: '基本护肤知识', path: '/life/基本护肤知识', note: '屏障清洁与活性成分' },
       { title: '油脂', path: '/life/油脂', note: '脂肪酸结构与食用油烟点' },
       { title: '风水', path: '/life/风水', note: '居住空间采光与动线通识' }

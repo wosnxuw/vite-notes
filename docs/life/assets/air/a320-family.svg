@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 436" role="img" aria-labelledby="title desc">
+  <title id="title">A319、A320 与 A321 同比例侧视图</title>
+  <desc id="desc">三架客机机头对齐，长度依次为 33.84、37.57、44.51 米。以常见早期客舱布局为例，比较翼上出口和客舱门的位置。</desc>
+  <style>
+    @media (max-width: 560px) {
+      text { font-size: 26px }
+    }
+  </style>
+  <defs>
+    <pattern id="windows" width="7.6" height="8" patternUnits="userSpaceOnUse">
+      <rect x="1" y="0" width="3.2" height="5" rx="1.5" fill="#657181"/>
+    </pattern>
+    <g id="nose">
+      <path d="M54 0Q32 1 20 15C14 18 0 22 0 30Q2 41 54 45" fill="#fff" stroke="#687384" stroke-width="1.5"/>
+      <path d="M19 16 27 9H34L30 16ZM32 16 36 9H42L43 16ZM45 16 44 9H49L52 12V16Z" fill="#354150"/>
+      <path d="M0 30Q4 29 10 30" stroke="#8390a0" fill="none"/>
+    </g>
+    <g id="tail" stroke="#687384" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M-121 0H-92L-47 -68H-27L-22 -10Q-16 0 0 4V11Q-47 20 -73 36Q-90 45 -121 45" fill="#fff"/>
+      <path d="M-86 6 -21 -11H-9L-48 10Z" fill="#dce2e9"/>
+    </g>
+    <g id="wing" stroke="#6c7888" stroke-linejoin="round" stroke-width="1.4">
+      <path d="M-11 37Q32 37 74 34L142 6H128L27 26Z" fill="#d2dae4"/>
+      <path d="M-12 29L26 31 21 46H-14Z" fill="#86909f"/>
+      <path d="M-35 32Q-12 28 7 35L19 40V49L7 51Q0 57 -35 55Q-38 44 -35 32Z" fill="#e8ecf1"/>
+      <path d="M-30 33V54M6 35V51" fill="none"/>
+    </g>
+    <rect id="door" y="7" width="12" height="25" rx="3" fill="#dcecff" stroke="#1d5fbf" stroke-width="1.8"/>
+    <rect id="exit" y="11" width="9" height="16" rx="2" fill="#dcecff" stroke="#1d5fbf" stroke-width="1.8"/>
+  </defs>
+  <rect width="820" height="436" rx="6" fill="#f1f3f6"/>
+  <g transform="translate(34 0)" font-family="sans-serif">
+    <g stroke="#bec7d2" stroke-dasharray="4 5"><path d="M0 60V406M541.44 120V409M601.12 254V409M712.16 384V409"/></g>
+    <g transform="translate(0 82)">
+      <path d="M54 0H421V45H54" stroke="#687384" stroke-width="1.5" fill="white"/>
+      <use href="#nose"/><use href="#tail" x="541.44"/>
+      <rect x="76" y="16" width="336" height="5" fill="url(#windows)"/>
+      <use href="#wing" x="202"/><use href="#door" x="57"/><use href="#exit" x="229"/><use href="#door" x="418"/>
+    </g>
+    <g transform="translate(0 213)">
+      <path d="M54 0H481V45H54" stroke="#687384" stroke-width="1.5" fill="white"/>
+      <use href="#nose"/><use href="#tail" x="601.12"/>
+      <rect x="76" y="16" width="398" height="5" fill="url(#windows)"/>
+      <use href="#wing" x="235"/><use href="#door" x="57"/><use href="#exit" x="250"/><use href="#exit" x="267"/><use href="#door" x="478"/>
+    </g>
+    <g transform="translate(0 344)">
+      <path d="M54 0H592V45H54" stroke="#687384" stroke-width="1.5" fill="white"/>
+      <use href="#nose"/><use href="#tail" x="712.16"/>
+      <rect x="76" y="16" width="508" height="5" fill="url(#windows)"/>
+      <use href="#wing" x="303"/><use href="#door" x="57"/><use href="#door" x="219"/><use href="#door" x="436"/><use href="#door" x="589"/>
+    </g>
+    <g fill="#1d2939" font-size="21" font-weight="600">
+      <text y="48">A319　33.84 m</text><text y="179">A320　37.57 m</text><text y="310">A321　44.51 m</text>
+    </g>
+    <g fill="#1d5fbf" font-size="17">
+      <text x="199" y="48">一个翼上出口</text><text x="199" y="179">两个翼上出口</text><text x="199" y="310">机翼前后各有一道门</text>
+    </g>
+  </g>
+</svg>
